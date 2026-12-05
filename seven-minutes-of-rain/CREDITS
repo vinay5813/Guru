@@ -1,0 +1,12 @@
+Seven Minutes of Rain — credits for third-party material
+
+Music: an original score, played on sampled instruments:
+Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios)
+
+Fonts (SIL Open Font License 1.1, texts in fonts/OFL.txt and fonts/OFL_playfair.txt):
+  Playfair Display, Playfair Display SC — Claus Eggers Sørensen (github.com/google/fonts)
+  Old Standard TT — Alexey Kryukov (github.com/google/fonts)
+
+Picture, rendering and sound tools: the Lemo-Opuscar library's 1920s Silent Film engine (ink, redraw, print pass,
+intertitles, figure rig) and its core tools, MIT licence (github.com/lemomo-ai/lemo-opuscar).
+The projector ambience is synthesized. No voice, no stock footage, no generated images.
