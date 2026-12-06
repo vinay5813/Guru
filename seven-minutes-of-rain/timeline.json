@@ -1,0 +1,162 @@
+{
+ "DUR": 90,
+ "SEC": {
+  "HURRY": {
+   "name": "HURRY",
+   "t0": 0,
+   "t1": 8,
+   "dur": 8,
+   "bpm": 132,
+   "beat": 0.45454545454545453,
+   "mood": "Hurry: he runs in from the rain"
+  },
+  "TITLE": {
+   "name": "TITLE",
+   "t0": 8,
+   "t1": 12.5,
+   "dur": 4.5,
+   "bpm": 72,
+   "beat": 0.8333333333333334,
+   "mood": "title card, the theme in D minor"
+  },
+  "WAIT": {
+   "name": "WAIT",
+   "t0": 12.5,
+   "t1": 25,
+   "dur": 12.5,
+   "bpm": 72,
+   "beat": 0.8333333333333334,
+   "mood": "Misterioso: the glances, the gust, the drips"
+  },
+  "UMB": {
+   "name": "UMB",
+   "t0": 25,
+   "t1": 35,
+   "dur": 10,
+   "bpm": 72,
+   "beat": 0.8333333333333334,
+   "mood": "Tenderly: the umbrella opens (push-in)"
+  },
+  "GLOVE": {
+   "name": "GLOVE",
+   "t0": 35,
+   "t1": 40.5,
+   "dur": 5.5,
+   "bpm": 72,
+   "beat": 0.8333333333333334,
+   "mood": "iris on the dropped glove; SILENCE from 38.0"
+  },
+  "HAND": {
+   "name": "HAND",
+   "t0": 40.5,
+   "t1": 47,
+   "dur": 6.5,
+   "bpm": 72,
+   "beat": 0.8333333333333334,
+   "mood": "the hand-over; the touch at 43.0"
+  },
+  "SMILE": {
+   "name": "SMILE",
+   "t0": 47,
+   "t1": 55,
+   "dur": 8,
+   "bpm": 72,
+   "beat": 0.8333333333333334,
+   "mood": "Tenderly II: the smile, the print warms"
+  },
+  "BUS": {
+   "name": "BUS",
+   "t0": 55,
+   "t1": 65,
+   "dur": 10,
+   "bpm": 60,
+   "beat": 1,
+   "mood": "SILENCE, then the bus (reverse angle)"
+  },
+  "DEPART": {
+   "name": "DEPART",
+   "t0": 65,
+   "t1": 70.5,
+   "dur": 5.5,
+   "bpm": 60,
+   "beat": 1,
+   "mood": "the bus pulls away"
+  },
+  "CARD": {
+   "name": "CARD",
+   "t0": 70.5,
+   "t1": 74,
+   "dur": 3.5,
+   "bpm": 60,
+   "beat": 1,
+   "mood": "card: \"It was never his bus.\""
+  },
+  "WALK": {
+   "name": "WALK",
+   "t0": 74,
+   "t1": 83,
+   "dur": 9,
+   "bpm": 66,
+   "beat": 0.9090909090909091,
+   "mood": "he walks off into the rain; fade to black"
+  },
+  "END": {
+   "name": "END",
+   "t0": 83,
+   "t1": 90,
+   "dur": 7,
+   "bpm": 66,
+   "beat": 0.9090909090909091,
+   "mood": "The End; curtains close; run-out"
+  }
+ },
+ "HIT": {
+  "runIn": 1.2,
+  "skid": 3,
+  "shake": 4,
+  "wipe": 6,
+  "sit": 6.6,
+  "title": 8,
+  "look1": 14,
+  "turn1": 15.2,
+  "snap1": 15.4,
+  "look2": 17.6,
+  "turn2": 18.4,
+  "snap2": 18.6,
+  "gust": 20.5,
+  "drip1": 21.4,
+  "drip2": 22.2,
+  "drip3": 23,
+  "hesitate": 25,
+  "open": 26.3,
+  "slide": 27.5,
+  "under": 30,
+  "upLook": 30.5,
+  "atHer": 32,
+  "drop": 35,
+  "land": 36,
+  "silence1": 38,
+  "reach": 39.3,
+  "lift": 40,
+  "touch": 43,
+  "smile1": 48.5,
+  "smile2": 50.5,
+  "silence2": 55,
+  "lights": 55.5,
+  "rumble": 56,
+  "busStop": 59,
+  "doors": 59.5,
+  "stand": 60,
+  "echo": 61.8,
+  "keep": 63.5,
+  "board": 64.2,
+  "doorsShut": 64.7,
+  "pullOut": 65.3,
+  "wave": 66,
+  "card": 70.5,
+  "walk": 74.6,
+  "fade": 80.5,
+  "end": 83,
+  "curtainOut": 87.6
+ }
+}
